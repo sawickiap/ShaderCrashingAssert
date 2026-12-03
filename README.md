@@ -6,6 +6,9 @@ Author: Adam Sawicki - http://asawicki.info<br>
 Version: 0.0.1, 2023-08-19<br>
 License: MIT
 
+**UPDATE 2026-12-03: This library was a workaround for the long-standing problem in DirectX 12. Since Agility SDK 1.621.0 released 2026-12-02, native intrinsic `DebugBreak()` is now available and recommended to use for this purpose, and this library is obsolete.
+See [D3D12: Debug Break](https://github.com/microsoft/DirectX-Specs/blob/master/d3d/D3D12DebugBreak.md) specification and [0039 - Debugging Intrinsics](https://github.com/microsoft/hlsl-specs/blob/main/proposals/0039-debugbreak.md) HLSL proposal.**
+
 # User guide
 
 This is a single-header library, so you only need to copy file "ShaderCrashingAssert.h" into your project. It is truly header-only library, not "STB-style", which means all the functions are defined as inline and there is no need to extract the implementation into a .cpp file with some macro.
